@@ -2411,6 +2411,12 @@ HJ inlibra.com
 HJ www.inlibra.com
 DJ inlibra.com
 
+# Added per cwlamb 2026-12-02
+Title Inorganic Crystal Structure Database (ICSD)
+URL https://icsd.fiz-karlsruhe.de/
+HJ https://icsd.fiz-karlsruhe.de/
+DJ fiz-karlsruhe.de
+
 # INSPIRE moved to common stanza
 
 # Updated per ralight 2026-10-02
