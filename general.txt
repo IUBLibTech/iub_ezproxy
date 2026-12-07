@@ -871,6 +871,12 @@ HJ https://www.biblioscout.net
 HJ www.biblioscout.net
 DJ biblioscout.net
 
+# Added per ralight 2026-12-07
+# Authentication method SSO. EZproxy added for optimal IUCAT experience.
+Title Big Ten Academic Alliance Hosted Streaming Media
+NeverProxy https://hsm.btaa.org
+NeverProxy hsm.btaa.org
+
 # Updated per ralight 2022-08-15
 AnonymousURL +https://api.digitalconcerthall.com/*
 AnonymousURL +https://sentry.digitalconcerthall.com/*
@@ -1423,21 +1429,7 @@ HJ http://cmuc.karlin.mff.cuni.cz
 HJ cmuc.karlin.mff.cuni.cz
 DJ cuni.cz
 
-# Updated per ralight 2022-10-24
-Title The Company of Biologists (updated 20221024)
-URL https://www.biologists.com/
-HJ https://journals.biologists.com
-HJ bio.biologists.org
-HJ https://bio.biologists.org
-HJ dev.biologists.org
-HJ https://dev.biologists.org
-HJ dmm.biologists.org
-HJ https://dmm.biologists.org
-HJ jcs.biologists.org
-HJ https://jcs.biologists.org
-HJ jeb.biologists.org
-HJ https://jeb.biologists.org
-DJ biologists.com
+# Company of Biologists moved to common stanza: company-biologists.txt
 
 # Updated per ralight 2023-05-09
 # Stanza previously called Comptes rendus mathematiques de l'Academie des sciences
@@ -1624,13 +1616,6 @@ Title Diaolong China and Japan Rare Books Database Collection
 URL http://hunteq.com/ancientc/ancientkm
 HJ hunteq.com
 DJ hunteq.com
-
-# Updated per RAL 2019-12-04
-Title DIDO: Digital Images Delivered Online
-URL http://dido.dlib.indiana.edu/
-H dido.dlib.indiana.edu
-H http://www.dlib.indiana.edu/collections/dido
-H www.dlib.indiana.edu
 
 # Updated per ralight 2021-10-14
 Title Digital Dictionary of Buddhism and CJKV-E Dictionaries
@@ -3898,11 +3883,11 @@ AnonymousURL -*
 
 ## **************************PPPPP*****************************************************************
 
-# Added per ralight 2023-03-15
+# Updated per ralight 2026-12-07
 # Stanza added to improve IUCAT experience
 Title Pages Online
-URL https://pages.dlib.indiana.edu/
-HJ pages.dlib.indiana.edu
+NeverProxy https://pages.dlib.indiana.edu
+NeverProxy  pages.dlib.indiana.edu
 
 # Updated per ralight 2026-07-06
 # Stanza previously called The Parliament Rolls of Medieval England
@@ -5172,14 +5157,13 @@ DJ v-r.de
 DJ vr-elibrary.de
 DJ vandenhoeck-ruprecht-verlage.com
 
-# Added per ralight 2023-04-04
+# Updated per ralight 2026-12-07
 # Authentication method SSO. EZproxy added for optimal IUCAT experience.
 Title Variations
-URL https://dlib.indiana.edu/variations
-HJ https://dlib.indiana.edu
-HJ http://dlib.indiana.edu
-HJ http://purl.dlib.indiana.edu
-HJ https://purl.dlib.indiana.edu
+NeverProxy https://dlib.indiana.edu/variations
+NeverProxy dlib.indiana.edu
+NeverProxy https://purl.dlib.indiana.edu
+NeverProxy purl.dlib.indiana.edu
 
 # Updated per RAL 2021-01-21
 # Access in Music Library only
