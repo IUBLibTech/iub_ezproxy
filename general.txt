@@ -144,8 +144,6 @@ DJ indiastatjournals.in
 ## **************************AAAAA*****************************************************************
 
 
-
-
 # Updated per ralight 2026-11-19
 T A&AePortal
 U https://www.aaeportal.com
@@ -772,7 +770,7 @@ NeverProxy elibrary.aes2.org
 
 ## **************************BBBBB*****************************************************************
 
-# Updated per ralight 2025-09-24
+# Last reviewed by ralight 2026-12-08
 Title BalkanInsight (updated 20250917)
 URL https://www.balkaninsight.com
 HJ balkaninsight.com
@@ -789,15 +787,7 @@ Replace ="//^Sbalkaninsight.com^
 Find , //balkaninsight.com
 Replace , //^Sbalkaninsight.com^
 
-# Updated to https per RAL 2021-01-19
-# Previously called Bar Ilan Responsa
-Title Online Responsa Project
-URL https://www.responsa.co.il/loginform.aspx
-HJ http://www.responsa.co.il
-HJ www.responsa.co.il
-DJ responsa.co.il
-
-# updated per CWL 12-11-2020
+# Last reviewed by ralight 2026-12-08
 Title BCC Research
 URL https://www.bccresearch.com/epublish/index/loginip
 HJ https://www.bccresearch.com/
@@ -808,8 +798,11 @@ DJ bccresearch.com
 DJ academic.bccresearch.com
 DJ tto.bccresearch.com 
 
+# Updated per ralight 2026-12-08
 Title BDSL Online
-URL http://www.bdsl-online.de
+URL https://www.bdsl-online.de/
+HJ http://www.bdsl-online.de
+HJ www.bdsl-online.de
 DJ bdsl-online.de
 
 # Updated per ralight 2026-01-06
@@ -860,7 +853,7 @@ HJ oa.berghahnbooksonline.com
 DJ berghahnbooks.com
 DJ berghahnjournals.com
 
-# Added per ralight 2022-10-24
+# Last reviewed by ralight 2026-12-08
 # New site for Franz Steiner journal content
 T BiblioScout (Added 20221006)
 U https://biblioscout.net
@@ -877,20 +870,7 @@ Title Big Ten Academic Alliance Hosted Streaming Media
 NeverProxy https://hsm.btaa.org
 NeverProxy hsm.btaa.org
 
-# Updated per ralight 2022-08-15
-AnonymousURL +https://api.digitalconcerthall.com/*
-AnonymousURL +https://sentry.digitalconcerthall.com/*
-AnonymousURL +https://plausible.digitalconcerthall.com/*
-AnonymousURL +https://apps.digitalconcerthall.com/*
-Title Digital Concert Hall (OCLC IncludeFile updated 20220809)
-URL https://www.digitalconcerthall.com
-HJ https://www.digitalconcerthall.com
-HJ www.digitalconcerthall.com
-DJ digitalconcerthall.com
-AnonymousURL -*
-NeverProxy https://images.digitalconcerthall.com
-
-# Updated per RAL 2020-08-26
+# Last reviewed by ralight
 NeverProxy pwapi.arabidopsis.org
 Title BioCyc
 URL https://biocyc.org
@@ -911,7 +891,7 @@ DJ humancyc.org
 DJ bsubcyc.org
 DJ brg-files.ai.sri.com
 
-# Added per RAL 2020-06-16
+# Last reviewed 2026-12-08
 # Elsevier title with access on native platform
 Title Biological Psychiatry
 URL https://www.biologicalpsychiatryjournal.com
@@ -947,16 +927,14 @@ DJ bone-abstracts.org
 DJ endocrine-abstracts.org
 DJ reproduction-abstracts.org
 
-# Updated per RAL 202-09-10
-Title Birds of the World (formerly "Birds of North America")
+# Updated per ralight 2026-12-08
+Title Birds of the World (formerly "Birds of North America")(updated 20200518)
 URL https://birdsoftheworld.org
 HJ http://birdsoftheworld.org
 HJ birdsoftheworld.org
-HJ https://ebird.org
-HJ ebird.org
-DJ ebird.org
 DJ birdsoftheworld.org
 
+# Remove stanza after 2026 due to cancellation
 # Updated per cwlamb 2023-09-29
 ClientTimeout 180
 RemoteTimeout 180
@@ -975,6 +953,7 @@ HJ library.bizminer.com
 DJ bizminer.com
 AnonymousURL -*
 
+# Appears to have moved to OA. Remove stanza after 2026 once confirming OA status for all years & ensuring correct Ex Libris 360 tracking
 # Updated to https per RAL 2020-01-09
 Title Blake an Illustrated Quarterly
 URL https://blakequarterly.org/index.php/blake
@@ -1061,15 +1040,6 @@ Option NoMetaEZproxyRewriting
 
 
 ## **************************CCCCC*****************************************************************
-
-# Updated per ralight 2021-07-27
-Title C.H. Beck journals
-URL https://www.beck-elibrary.de
-HJ https://elibrary.chbeck.de
-HJ www.beck-elibrary.de
-HJ elibrary.chbeck.de
-DJ beck-elibrary.de
-DJ chbeck.de
 
 # Updated per ralight 2023-02-22
 # Central Asia and the Caucasus journal tracked in Single Journals database
@@ -1616,6 +1586,19 @@ Title Diaolong China and Japan Rare Books Database Collection
 URL http://hunteq.com/ancientc/ancientkm
 HJ hunteq.com
 DJ hunteq.com
+
+# Last reviewed by ralight 2026-12-08
+AnonymousURL +https://api.digitalconcerthall.com/*
+AnonymousURL +https://sentry.digitalconcerthall.com/*
+AnonymousURL +https://plausible.digitalconcerthall.com/*
+AnonymousURL +https://apps.digitalconcerthall.com/*
+Title Digital Concert Hall (OCLC IncludeFile updated 20220809)
+URL https://www.digitalconcerthall.com
+HJ https://www.digitalconcerthall.com
+HJ www.digitalconcerthall.com
+DJ digitalconcerthall.com
+AnonymousURL -*
+NeverProxy https://images.digitalconcerthall.com
 
 # Updated per ralight 2021-10-14
 Title Digital Dictionary of Buddhism and CJKV-E Dictionaries
@@ -2386,14 +2369,27 @@ DJ e-unwto.scienceconnect.io
 # INFORMS PubsOnline moved to common stanza: informs-pubsonline.txt
 # Ingenta moved to common stanza
 
-# Added per ralight 2025-12-10
-# New platform that will replace CH Beck and Nomos platforms
-Title Inlibra (updated 20251203)
+# Updated per ralight 2026-12-08
+Title Inlibra (Updated 20261207)
 URL https://www.inlibra.com
+HJ beck-elibrary.de
+HJ elibrary.chbeck.de
+HJ elibrary.vahlen.de
+HJ elibrary.vdi-verlag.de
+HJ https://beck-elibrary.de
+HJ https://elibrary.chbeck.de
+HJ https://elibrary.vahlen.de
+HJ https://elibrary.vdi-verlag.de
 HJ https://inlibra.com
+HJ https://tectum-elibrary.de
+HJ https://www.beck-elibrary.de
 HJ https://www.inlibra.com
+HJ https://www.tectum-elibrary.de
 HJ inlibra.com
+HJ tectum-elibrary.de
+HJ www.beck-elibrary.de
 HJ www.inlibra.com
+HJ www.tectum-elibrary.de
 DJ inlibra.com
 
 # Added per cwlamb 2026-12-02
@@ -3809,6 +3805,15 @@ Title Online Egyptological bibliography
 URL http://oeb.griffith.ox.ac.uk
 HJ https://oeb.griffith.ox.ac.uk/
 HJ oeb.griffith.ox.ac.uk
+
+# Last reviewed by ralight 2026-12-08
+# Previously called Bar Ilan Responsa
+Title Online Responsa Project
+URL https://www.responsa.co.il/loginform.aspx
+HJ http://www.responsa.co.il
+HJ www.responsa.co.il
+DJ responsa.co.il
+
 
 # Added per ralight 2022-11-07
 # Related to  New Yorker Digital Archive
