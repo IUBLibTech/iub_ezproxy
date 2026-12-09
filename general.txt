@@ -3781,25 +3781,6 @@ HJ https://www.onepetro.org
 HJ www.onepetro.org
 DJ onepetro.org
 
-# Updated per ralight 2023-05-22
-# Stanza formerly called OneSource Global Business Browser
-Option DomainCookieOnly 
-Title D&B Hoovers 
-URL https://app.hoovers.dnb.com/?LogonUserID=RollingUserID 
-Host https://app.hoovers.dnb.com/ 
-# Legacy http onesource host included to prevent problems during URL change process. Can be removed after URL change process completed.
-HJ http://logon.onesource.com
-DJ app.avention.com
-DJ avention.com 
-DJ signon.onesource.com 
-DJ onesource.com 
-DJ app.hoovers.dnb.com 
-DJ hoovers.dnb.com 
-DJ dnb.com 
-Option Cookie 
-HTTPMethod PUT 
-HTTPMethod DELETE
-
 # Updated per ralight 2022-03-17
 Title Online Egyptological bibliography
 URL http://oeb.griffith.ox.ac.uk
