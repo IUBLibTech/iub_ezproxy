@@ -11,6 +11,7 @@ AnonymousURL +https://gpa.eastview.com/*js*
 Title East View Information Services Inc (updated 20260616)
 ByteServe https://dlib\.eastview\.com/api/book/.*
 ByteServe https://dlib\.eastview\.com/ui-components/static/.*
+ByteServe https://iiif\.eastview\.com/iiif/2/.*\.(jpg|jpeg|png|tif|tiff|webp)$
 HTTPHeader -response -edit Content-Security-Policy RewriteURL(https://gpa.eastview.com)
 HTTPHeader -request -process Bib-Token
 URL https://dlib.eastview.com/login
