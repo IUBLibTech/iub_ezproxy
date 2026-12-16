@@ -129,11 +129,6 @@ Option Cookie
 
 ###################################   TEMPORARY RESOURCES   #######################################
 
-# Added per cwlamb 2026-09-09
-# Trial access though approximately 2026-12-09
-Title IndiastatJournals
-URL https://indiastatjournals.in/
-DJ indiastatjournals.in
 
 ####################################################################################################
 
@@ -176,18 +171,6 @@ DJ ruhr-uni-bochum.de
 DJ rub.de
 DJ ru.nl
 
-# Last reviewed by ralight 2026-11-25
-# Previously called Academic Rights Press
-Title MusicID ARP
-URL http://www.academicrightspress.com/
-HJ https://www.academicrightspress.com/
-HJ https://academicrightspress.com
-HJ https://musicid.academicrightspress.com
-HJ academicrightspress.com
-HJ musicid.academicrightspress.com
-DJ academicrightspress.com
-
-
 # Updated per ralight 2026-01-13
 Title Acta Astronomica
 URL https://acta.astrouw.edu.pl/
@@ -215,6 +198,16 @@ HJ mag.adage.com
 DJ home.adage.com
 DJ mag.adage.com
 DJ adage.com
+
+# Updated per ralight 2026-12-16
+# Also called Elgar's Advanced Introductions Law Collection
+T Advanced Intros (Added 20230613)
+URL https://www.advancedintros.com
+HJ https://www.advancedintros.com
+HJ https://advancedintros.com
+HJ http://advancedintros.com
+HJ www.advancedintros.com
+DJ advancedintros.com
 
 # Updated per ralight 2026-11-25
 Title Aevum
@@ -870,7 +863,7 @@ Title Big Ten Academic Alliance Hosted Streaming Media
 NeverProxy https://hsm.btaa.org
 NeverProxy hsm.btaa.org
 
-# Last reviewed by ralight
+# Last reviewed by ralight 2026-12-08
 NeverProxy pwapi.arabidopsis.org
 Title BioCyc
 URL https://biocyc.org
@@ -899,7 +892,7 @@ HJ www.biologicalpsychiatryjournal.com
 HJ biologicalpsychiatryjournal.com
 DJ biologicalpsychiatryjournal.com
 
-# BioOne Complete moved to common stanza
+# BioOne Complete moved to common stanza: bioone.txt
 
 # Updated per ralight 2026-07-10
 Title Bioscientifica (updated 20260707)
@@ -961,33 +954,8 @@ HJ http://blakequarterly.org/index.php/blake
 HJ blakequarterly.org
 DJ blakequarterly.org
 
-# [per ralight] Stanza added to account for B-LAW access to resource via proxy 2018 Feb 06
-Title Bloomberg BNA Health
-URL http://healthlawrc.bna.com
-HJ healthlawrc.bna.com
-DJ healthlawrc.bna.com
 
-# Updated per RAL 2020-09-10
-Title Books in Print
-URL http://www.booksinprint.com
-HJ https://www.booksinprint.com
-HJ www.booksinprint.com
-HJ booksinprint.com
-DJ booksinprint.com
-HJ www.booksinprint2.com
-HJ booksinprint2.com
-DJ booksinprint2.com
-HJ www.bowker.com
-HJ bowker.com
-DJ bowker.com
-HJ www.patronbooksinprint.com
-HJ patronbooksinprint.com
-DJ patronbooksinprint.com
-HJ www.globalbooksinprint.com
-HJ globalbooksinprint.com
-DJ globalbooksinprint.com
-
-# Updated per ralight 2025-12-02
+# Last reviewed by ralight 2026-12-16
 # Stanza provided by Brepols following platform migration, not yet updated in OCLC stanza list
 Title BrepolsOnline
 URL https://www.brepolsonline.net/
@@ -996,12 +964,13 @@ DJ brepolsonline.net
 NeverProxy instance.metastore.ingenta.com
 NeverProxy pub2web.metastore.ingenta.com 
 
+# Last reviewed by ralight 2026-12-16
 Title Bridgeman Education
 URL http://www.bridgemaneducation.com/
 HJ https://www.bridgemaneducation.com
 DJ bridgemaneducation.com 
 
-# Added per ralight 2022-05-09
+# Last reviewed by ralight 2026-12-16
 Title Bristol University Press Digital (updated 20220502)
 HTTPHeader -request -process X-Requested-With
 URL https://bristoluniversitypressdigital.com/
@@ -1013,9 +982,9 @@ HJ ams.bristoluniversitypressdigital.com
 DJ bristoluniversitypressdigital.com
 
 
-# Britannica - Consumer moved to common stanza
+# Britannica - Consumer moved to common stanza: britannicaacademic.txt
 
-# Added per CWL 09-19-2023
+# Last reviewed by ralight 2026-12-16
 Title BuildingGreen 
 URL https://www.buildinggreen.com
 HJ www.buildinggreen.com
@@ -1023,7 +992,7 @@ HJ www2.buildinggreen.com
 DJ buildinggreen.com
 RedirectSafe buildinggreen.com
 
-# added per cwlamb 2024-12-17
+# Last reviewed by ralight 2026-12-16
 Option MetaEZproxyRewriting
 Title British Online Archives (updated 20240730)
 MimeFilter application/json .* javascript
@@ -1041,6 +1010,7 @@ Option NoMetaEZproxyRewriting
 
 ## **************************CCCCC*****************************************************************
 
+# Serials ordering investigating access problem 2026-12-16
 # Updated per ralight 2023-02-22
 # Central Asia and the Caucasus journal tracked in Single Journals database
 Title CA & CC Press
@@ -1121,14 +1091,7 @@ Replace redirect":"https://^Sstm.cairn.info^/
 AnonymousURL -*
 Option Cookie
 
-# Updated to https per RAL 2021-03-4
-Title Canadian Journal of Communication
-URL https://www.cjc-online.ca/index.php/journal/issue/archive
-HJ http://www.cjc-online.ca
-HJ www.cjc-online.ca
-DJ cjc-online.ca
-
-# Updated per RAL 2020-11-05
+# Last reviewed by ralight 2026-12-16
 Title Canadian Science Publishing (formerly NRC Research Press)
 URL https://cdnsciencepub.com/
 HJ blog.cdnsciencepub.com
@@ -1144,36 +1107,27 @@ HJ www.nrcresearchpress.com
 DJ cdnsciencepub.com
 DJ nrcresearchpress.com
 
-# Added per RAL 2018-10-17
+# Last reviewed by ralight 2026-12-16
 Title Canterbury Dictionary of Hymnology
 URL https://hymnology.hymnsam.co.uk
 HJ hymnology.hymnsam.co.uk
 HJ hymnsam.co.uk
 DJ hymnsam.co.uk
 
-Title Career Insider Law
-URL https://careerinsider.vault.com/wps/portal/careerinsider?parrefer=678
-HJ http://careerinsider.vault.com
-HJ careerinsider.vault.com
-HJ www.vault.com
-HJ guides.vault.com
-HJ vault.com
-DJ vault.com
-
+# Updated per ralight 2026-12-16
 Title Carl Beck Papers in Russian and East European Studies
-URL http://carlbeckpapers.pitt.edu/ojs/index.php/cbp/issue/archive
+URL https://carlbeckpapers.pitt.edu/ojs/index.php/cbp/issue/archive
+HJ http://carlbeckpapers.pitt.edu
 HJ carlbeckpapers.pitt.edu
 DJ pitt.edu
 
-# Added per rms 2020-05-19
+# Updated per ralight 2026-12-16
 Title Catalyst: a journal of theory & strategy
 URL https://catalyst-journal.com/issues
 HJ catalyst-journal.com
 DJ catalyst-journal.com
-### new for 6.1 when you have issues with wildcard certs
-#Option ForceWildcardCertificate
 
-# Updated per RAL 2020-09-17
+# Last reviewed by ralight 2026-12-16
 Title Cell Press
 URL https://www.cell.com
 HJ www.cell.com
@@ -1188,12 +1142,20 @@ HJ cell.com
 DJ cell.com
 DJ elsevierhealth.com
 
-# Updated per ralight 2023-10-03
+# Last reviewed by ralight 2026-12-16
 Title Census CD Neighborhood Change Database
 URL https://demographics.geolytics.com/NCDB/login.aspx
 HJ http://demographics.geolytics.com
 HJ demographics.geolytics.com
 DJ geolytics.com
+
+# Updated per ralight 2026-12-16
+Title  Centre for Economic Policy Research Publications
+URL https://cepr.org/publications
+HJ https://www.cepr.org
+HJ http://www.cepr.org
+HJ www.cepr.org
+DJ cepr.org
 
 # Updated per ralight 2026-01-07
 # Stanza formerly called Central and Eastern European Library
@@ -1205,7 +1167,7 @@ HJ https://ceeol.com
 HJ ceeol.com
 DJ ceeol.com
 
-# Updated per ralight 2022-07-06
+# Last reviewed by ralight 2026-12-16
 Title Chao xing qi kan
 URL https://qikan.chaoxing.com/
 HJ qikan.chaoxing.com
@@ -1213,6 +1175,7 @@ DJ chaoxing.com
 NeverProxy ss.chaoxing.com
 NeverProxy rtt.5read.com
 
+# Serials ordering investigating access problem 2026-12-16
 Title Chemical Educator
 URL http://chemeducator.org/tocs.htm
 HJ chemeducator.org
@@ -1220,7 +1183,7 @@ DJ chemeducator.org
 
 # Chicago Manual of Style Online (CMOS) moved to common stanza: chicago-manual-style.txt
 
-# Updated per RAL 2021-04-05
+# Last reviewed by ralight 2026-12-16
 # Stanza modified from CLCD-provided-stanza
 # OCLC stanza is out of date
 Title Children's Literature Comprehensive Database (CLCD) 
@@ -1232,7 +1195,7 @@ HJ http://www.clcd.com
 HJ www.clcd.com 
 DJ clcd.com
 
-# added per CWL 8-10-21
+# Last reviewed by ralight 2026-12-16
 Title Chinalawinfo
 URL https://www.pkulaw.com
 HJ http://www.pkulaw.com
@@ -1243,7 +1206,7 @@ DJ pkulaw.com
 DJ en.pkulaw.cn
 DJ www.pkulaw.com
 
-#  Added https per RAL 2018-12-06
+# Last reviewed by ralight 2026-12-16
 Title China Data Online
 URL http://china-data-online.com
 HJ https://www.china-data-online.com/
@@ -1262,25 +1225,25 @@ HJ apabi.com
 HJ dlib.apabi.com
 DJ apabi.com
 
+# Last reviewed by ralight 2026-12-16
 Title Chinese Ancient Texts
 URL https://www.chant.org/scripts/member_login.asp
 HJ http://www.chant.org
 HJ www.chant.org
 DJ chant.org
 
-# Updated per RAL 2020-09-17
-Title Choice Reviews
+# Updated by ralight 2026-12-16
+Title Choice Reviews (updated 20200408)
 URL https://www.choicereviews.org/
 HJ http://www.choicereviews.org/
 HJ www.choice360.org
 HJ choice360.org
-HJ https://choicereviews.org
 DJ choicereviews.org
 DJ choice360.org
 
 # CIC E-publishing Venture moved to common stanza: cic-epublishing-venture.txt
 
-# Updated per ralight 2022-02-24
+# Last reviewed by ralight 2026-12-16
 Title CIOS (updated 20220216)
 URL https://www.cios.org
 HJ http://www.cios.org
@@ -1290,30 +1253,21 @@ HJ http://shadow.cios.org
 HJ http://www.cios.org
 DJ cios.org
 
-# Updated per cwlamb 2023-04-12
+# Last reviewed by ralight 2026-12-16
 # Formerly called Classical Performer 
 Title International Journal of Music
 URL https://ijm.education
 HJ https//ijm.education
 DJ ijm.education
 
-# Updated per ralight 2022-03-31
-Title Classical Singer (updated 20220330)
-URL https://www.csmusic.net/
-HJ  www.csmusic.net
-DJ  csmusic.net
 
-# added per CWL 10-25-23
+# Last reviewed by ralight 2026-12-16
 Title Classification Web Plus
 URL https://classweb.org/
 HJ https://classweb.org/
 HJ http://classweb.org/
 HJ classweb.org/
 DJ classweb.org/
-
-# New [per prowens] 17 July 2012 cs
-Title CLOCKSS
-URL http://www.clockss.org/clockss
 
 # Added per ralight 2026-01-13
 Title Coherent Digital Resources (updated 20250331)
@@ -1343,7 +1297,7 @@ DJ oceaniacommons.net
 DJ policycommons.net
 DJ southasiacommons.net
 
-# Updated per ralight 2023-05-23
+# Last reviewed by ralight 2026-12-16
 T Cold Spring Harbor Laboratory Press (OCLC IncludeFile updated 20230519)
 U https://www.cshlpress.org
 HJ cshperspectives.cshlp.org
@@ -1377,6 +1331,7 @@ DJ rnajournal.org
 
 # College & Research Libraries moved to commons stanza: college-research-libraries.txt
 
+# Last reviewed by ralight 2026-12-16
 Title College Source
 URL https://cso.collegesource.com/
 HJ http://www.collegesource.org
@@ -1387,11 +1342,14 @@ DJ collegesource.org
 DJ dgf.org
 DJ cgf.org
 
+# Updated per ralight 2026-12-16
 Title Columbia Gazetteer of the World
-URL http://www.columbiagazetteer.org
+URL https://www.columbiagazetteer.org/main/Home.html
+HJ http://www.columbiagazetteer.org
 HJ www.columbiagazetteer.org
 DJ columbiagazetteer.org
 
+# Serials ordering investigating access problem 2026-12-16
 # Updated per RAL 2021-04-01
 Title COMMENTATIONES MATHEMATICAE UNIVERSITATIS CAROLINAE
 URL https://cmuc.karlin.mff.cuni.cz/
@@ -1401,19 +1359,7 @@ DJ cuni.cz
 
 # Company of Biologists moved to common stanza: company-biologists.txt
 
-# Updated per ralight 2023-05-09
-# Stanza previously called Comptes rendus mathematiques de l'Academie des sciences
-Title Mathematical Reports (Added 20230501)
-URL https://mr.math.ca/
-HJ http://mr.math.ca/
-HJ https://cr.math.ca
-HJ http://cr.math.ca
-HJ https://mathreports.ca
-HJ http://mathreports.ca
-DJ mathreports.ca
-DJ math.ca
-
-# Updated per ralight 2023-04-18
+# Last reviewed by ralight 2026-12-16
 T Computing Reviews (OCLC IncludeFile updated 20230417)
 U https://www.computingreviews.com/
 HJ computingreviews.com
@@ -1423,7 +1369,7 @@ HJ www.computingreviews.com
 # Extra host included during migration period
 HJ http://www.ComputingReviews.com
 
-# Updated per ralight 2024-01-29
+# Last reviewed by ralight-2026-12-16
 # HTTPheader line localized by recommendation from OCLC to resolve issue with other resources
 Title Content Select
 HTTPHeader -request -process X-Requested-With
@@ -1437,7 +1383,7 @@ HJ https://content-select.com
 HJ https://www.content-select.com
 HJ http://www.content-select.com
 
-
+# Last reviewed by ralight 2026-12-16
 T Crossref (OCLC IncludeFile updated 20231122)
 URL http://www.crossref.org
 HJ apps.crossref.org
@@ -1454,7 +1400,7 @@ HJ mr.crossref.org
 HJ www.crossref.org
 DJ crossref.org
 
-# Updated per ralight 2025-11-05
+# Last reviewed by ralight 2026-12-16
 Title CSIRO Publishing ebooks and journals (updated 20251028)
 URL https://www.publish.csiro.au/journals
 HJ https://www.publish.csiro.au
@@ -1476,6 +1422,7 @@ NeverProxy composer.connectsci.au
 
 ## **************************DDDDD*****************************************************************
 
+# Last reviewed by ralight 2026-12-16
 Title Daniels' Orchestral Music Online 
 URL https://daniels-orchestral.com
 HJ http://www.daniels-orchestral.com
@@ -1483,7 +1430,7 @@ HJ http://daniels-orchestral.com
 HJ www.daniels-orchestral.com
 DJ daniels-orchestral.com
 
-# Updated per ralight 2025-10-23
+# Last reviewed by ralight 2026-12-16
 AddUserHeader EZP-User
 Title Dar AlMandumah (updated 20251021)
 URL https://search.mandumah.com
@@ -1503,16 +1450,11 @@ HJ chinamovement.org
 HJ www.chinamovement.org 
 DJ chinamovement.org  
 
-# This stanza can be removed following transition to new platform (preceding stanza) per ralight 2026-07-13
-# Added per ralight 2025-05-12
-Title Database for the History of Contemporary Chinese Political Movements [old]
-URL http://ccrd.usc.cuhk.edu.hk/
-HJ https://ccrd.usc.cuhk.edu.hk/
-HJ ccrd.usc.cuhk.edu.hk
-DJ cuhk.edu.hk
-
+# Updated per ralight 2026-12-16
 Title Datenbank-Paket Duden
 URL https://www.munzinger.de/search/query?query.id=query-duden
+HJ https://online.munzinger.de
+HJ online.munzinger.de
 HJ www.munzinger.de
 DJ munzinger.de
 
@@ -1570,7 +1512,13 @@ Find https:\u002F\u002F
 Replace https://
 AnonymousURL -*
 
-# Updated per RAL 2020-10-01
+# Last reviewed by ralight 2026-12-16
+Title Diaolong China and Japan Rare Books Database Collection 
+URL http://hunteq.com/ancientc/ancientkm
+HJ hunteq.com
+DJ hunteq.com
+
+# Last reviewed by ralight 2026-12-16
 Title Dictionary of American Regional English (DARE)
 HTTPHeader -request -process X-Requested-With
 URL http://www.daredictionary.com/
@@ -1580,12 +1528,6 @@ HJ daredictionary.com
 DJ daredictionary.com
 
 # DOE Web Corpus moved to common stanza: doe-web-corpus.txt
-
-# added per CWL 4-13-21
-Title Diaolong China and Japan Rare Books Database Collection 
-URL http://hunteq.com/ancientc/ancientkm
-HJ hunteq.com
-DJ hunteq.com
 
 # Last reviewed by ralight 2026-12-08
 AnonymousURL +https://api.digitalconcerthall.com/*
@@ -1600,7 +1542,7 @@ DJ digitalconcerthall.com
 AnonymousURL -*
 NeverProxy https://images.digitalconcerthall.com
 
-# Updated per ralight 2021-10-14
+# Last reviewed by ralight 2026-12-16
 Title Digital Dictionary of Buddhism and CJKV-E Dictionaries
 URL http://buddhism-dict.net/ddb
 HJ http://www.buddhism-dict.net
@@ -1612,14 +1554,14 @@ DJ buddhism-dict.net
 
 # Digital Theatre Plus moved to common stanza: digital-theatre-plus.txt
 
-# Added per RAL 2020-08-27
+# Last reviewed by ralight 2026-12-16
 Title Digitalia Hispanica
 URL https://www.digitaliapublishing.com/
 HJ http://www.digitaliapublishing.com
 HJ www.digitaliapublishing.com
 DJ digitaliapublishing.com
 
-# Updated per ralight 2022-03-10
+# Last reviewed by ralight 2026-12-16
 Title The Diplomat (updated 20220309)
 URL https://thediplomat.com
 HJ http://www.thediplomat.com
@@ -1628,39 +1570,30 @@ HJ https://magazine.thediplomat.com
 HJ magazine.thediplomat.com
 DJ thediplomat.com
 
+# Last reviewed by ralight 2026-12-16
 Title Directory of Music Faculties in Colleges and Universities, US and Canada
 URL https://lib.music.org/
 HJ lib.music.org
 HJ music.org
 DJ music.org
 
-# Updated to https per RAL 2021-05-06
-Title Discussion paper series - Centre for Economic Policy Research
-URL https://www.cepr.org/pubs/new-dps/dp_papers.htm
-HJ http://www.cepr.org
-HJ www.cepr.org
-HJ cepr.org
-DJ cepr.org
-
-##  Many sites use dx.doi.org when linking from one database to another.
-##  This definition is recommended for all configurations.?
-##  See http://www.oclc.org/support/documentation/ezproxy/db/doi.htm for details 
-
+# Updated per ralight 2026-12-16
 Title DRAM
 NeverProxy www.dramonline.org
 NeverProxy login.dramonline.org
 NeverProxy media.dramonline.org
 URL http://proxy.dramonline.org
+Host https://proxy.dramonline.org
 Host proxy.dramonline.org
 
-# Updated per ralight 2023-03-31
+# Last reviewed by ralight 2026-12-16
 # Resource is ID/PW, stanza maintained to improve IUCAT experience
 Title Ductus
 NeverProxy https://ductus.cloudmetro.com
 NeverProxy http://ductus.cloudmetro.com
 NeverProxy ductus.cloudmetro.com
 
-# Updated per ralight 2022-06-16
+# Last reviewed by ralight 2026-12-16
 Title Duncker & Humblot eLibrary (updated 20220610)
 HTTPHeader -response -edit Location RewriteURL(REReplace("!https://elibrary\.duncker-humblot\.com/pdf!g", RewriteURL("https://elibrary.duncker-humblot.com/pdf"), hh:value))
 URL https://elibrary.duncker-humblot.com/
@@ -1672,18 +1605,16 @@ Replace const COOKIE_DOMAIN = '^Selibrary.duncker-humblot.com^';
 Find https:\/\/elibrary.duncker-humblot.com
 Replace https:\/\/^Selibrary.duncker-humblot.com^
 
-# Updated per RAL 2021-05-13
+# Updated per ralight 2026-12-16
 # Also called Tijdschrift voor muziektheorie
 Title Dutch Journal of Music Theory
 URL https://lup.be/pages/archief-tijdschrift-voor-muziektheorie
-HJ http://upers.kuleuven.be/tvm_archief
-HJ lup.be
-HJ upers.kuleuven.be
-DJ kuleuven.be
 DJ lup.be
 
+# Updated per ralight 2026-12-16
 Title DUXIU
 URL http://www.duxiu.com/login.jsp
+HJ https://www.duxiu.com
 HJ www.duxiu.com
 HJ qw.duxiu.com
 DJ duxiu.com
@@ -1692,16 +1623,10 @@ Replace http%3a%2f%2f^pcover.duxiu.com^%2f
 Find http%3a%2f%2fbook%2eduxiu%2ecom%2f
 Replace http%3a%2f%2f^pbook.duxiu.com^%2f 
 
-# added per CWL 03-05-24
-Title The Digital Culture Art Course
-URL https://www.koreaa2z.com/
-HJ http://www.koreaa2z.com/
-HJ www.koreaa2z.com
-DJ koreaa2z.co
 
 ## **************************EEEEE*****************************************************************
 
-# Added per CWL 06-07-2019
+# Last reviewed by ralight 2026-12-16
 T E-Article
 U https://www.earticle.net/
 HJ https://www.earticle.net/
@@ -1709,19 +1634,14 @@ HJ earticle.net
 HJ http://www.earticle.net
 DJ earticle.net
 
-Title Earthquake Spectra
-URL http://www.earthquakespectra.org
-HJ www.earthquakespectra.org
-HJ earthquakespectra.org
-DJ earthquakespectra.org
-
+# Serials ordering investigating access problem 2026-12-16
 Title East Asian science, technology, and medicine
 URL http://www.eastm.org/index.php/journal/issue/archive
 HJ www.eastm.org
 HJ eastm.org
 DJ eastm.org
 
-# Updated per ralight 2023-10-03
+# Last reviewed by ralight 2026-12-16
 # This is the stanza for the main IU Bloomington Ebook Central Account (iub-ebooks)
 Title Ebook Central SSO
 Option ebraryUnencodedTokens
@@ -1733,7 +1653,7 @@ NeverProxy ebookcentral.proquest.com
 NeverProxy iub-ebooks.ebookcentral.proquest.com
 NeverProxy acs.ebookcentral.proquest.com
 
-# Updated per ralight 2023-10-03
+# Last reviewed by ralight 2026-12-16
 # Stanza exists to account for SSO for B-Law's campus-wide e-book purchases under library code indianasl
 Title Ebook Central SSO (indianasl)
 Option ebraryUnencodedTokens
@@ -1745,7 +1665,7 @@ NeverProxy ebookcentral.proquest.com
 NeverProxy indianasl.ebookcentral.proquest.com
 NeverProxy acs.ebookcentral.proquest.com
 
-# Updated per ralight 2025-11-05
+# Last reviewed by ralight 2026-12-16
 Title Edinburgh University Press (updated 20251103)
 URL https://www.euppublishing.com
 HJ eup.scienceconnect.io
@@ -1756,6 +1676,7 @@ HJ https://www.euppublishing.com
 HJ www.euppublishing.com
 DJ euppublishing.com
 
+# Last reviewed by ralight 2026-12-16
 Title EDP Publishing Journals
 URL https://www.edpsciences.org/en/
 HJ www.edpsciences.org
@@ -1770,24 +1691,18 @@ DJ aanda.org
 DJ annphys.org
 DJ edpsciences.org
 
-
 # eHRAF World Cultures moved to common stanza: ehraf-world-cultures.txt
-# Electronic Enlightenment moved to requireauthentication
 
+# Updated per ralight 2026-12-16
 Title Electronic Text Centre - University of New Brunswick
-URL http://journals.hil.unb.ca
+URL https://journals.lib.unb.ca
+HJ http://journals.hil.unb.ca
 HJ https://journals.hil.unb.ca
 HJ journals.hil.unb.ca
+HJ journals.lib.unb.ca
 DJ unb.ca
 
-# added per CWL 8-11-20
-Title Elgar's Advanced Introduction Series
-URL https://www.advancedintros.com/
-HJ http://www.advancedintros.com
-HJ www.advancedintros.com
-DJ advancedintros.com
-
-# Added per RAL 2020-11-02
+# Last reviewed by ralight 2026-12-16
 # Stanza needed for Encyclopedia of Private International Law
 Title Elgaronline
 HTTPHeader -request -process X-Requested-With
@@ -1801,7 +1716,7 @@ HJ www.elgaronline.com
 DJ e-elgar.co.uk
 DJ elgaronline.com
 
-# Updated per ralight 2025-06-04
+# Last reviewed by ralight 2026-12-16
 HTTPMethod PUT
 HTTPMethod DELETE
 Title Embase (updated 20250530)
@@ -1814,48 +1729,34 @@ DJ embase.com
 HJ acw.elsevier.com
 NeverProxy static.embase.com
 
-# Added per RAL 2018-04-13
-Title EMBO Press
-URL http://www.embopress.org/
-HJ www.embopress.org
-HJ msb.embopress.org
-HJ emboj.embopress.org
-HJ embomolmed.embopress.org
-HJ https://www.embopress.org
-HJ embopress.org
-DJ embopress.org
-
-# Stanza needed in conjunction with Emerald Insight per RAL 2019-07-18
-Title LibLynx
-URL https://connect.liblynx.com
-HJ connect.liblynx.com
-DJ connect.liblynx.com
-
 # ERIC moved to common stanza: eric-gov.txt
 
+# Updated per ralight 2026-12-16
 Title Ethnology
-URL http://ethnology.pitt.edu/ojs/index.php/Ethnology/issue/archive
-HJ telerehab.pitt.edu
+URL https://ethnology.pitt.edu/ojs/Ethnology/issue/archive
+HJ URL https://ethnology.pitt.edu
+HJ http://ethnology.pitt.edu
 HJ ethnology.pitt.edu
 DJ pitt.edu
 
 # Ethnologue moved to common stanza: ethnologue.txt
 
-Title Les Etudes classiques
-URL http://lesetudesclassiques.be/index.php/lec
-HJ lesetudesclassiques.be
-DJ lesetudesclassiques.be
-
-# Updated per ralight 2021-07-15
-Title Europa World of Learning
-URL https://www.worldoflearning.com/
-HJ http://www.worldoflearning.com
+# Updated per ralight 2026-12-16
+AnonymousURL +https://api.taylorfrancis.com/*
+AnonymousURL +https://events.taylorandfrancis.com/*
+Title World of Learning (updated 20220512)
+URL https://www.worldoflearning.com
+HJ https://www.worldoflearning.com
+HJ https://api.taylorfrancis.com
+HJ https://events.taylorandfrancis.com
 HJ www.worldoflearning.com
 DJ worldoflearning.com
+AnonymousURL -*
 
 # Europa World Plus moved to common stanza: europa-world-plus.txt
 
-# Updated per ralight 2025-05-21
+# Last reviewed by ralight 2026-12-16
+# Also called European Mathematical Society Press
 Title EMS Press (updated 20250427)
 URL https://ems.press
 H ems.press
@@ -1869,19 +1770,20 @@ D ems-ph.org
 D ems.press
 NeverProxy content.ems.press
 
-# Added per RAL 2020-12-10
+# Last reviewed by ralight 2026-12-16
 # Elsevier title with access on native platform
 Title European Journal of Cancer
 URL https://www.ejcancer.com/
 HJ www.ejcancer.com
 DJ ejcancer.com
 
+# Serials ordering investigating access problem 2026-12-16
 Title Evolutionary Ecology Research
 URL http://www.evolutionary-ecology.com
 HJ www.evolutionary-ecology.com
 DJ evolutionary-ecology.com
 
-# Updated per ralight 2023-05-23
+# Last reviewed by ralight 2026-12-16
 ProxyHostnameEdit ^exacteditions.com$ exacteditions-com
 ProxyHostnameEdit .exacteditions.com$ -exacteditions-com
 Title Exact Editions (OCLC IncludeFile updated 20230519)
@@ -1901,62 +1803,39 @@ DJ exacteditions.com
 
 ## **************************FFFFF*****************************************************************
 
-# Added per ralight 2021-09-20
-# Proxy prefix required as part of SPU per OCLC and provider instructions
-Option NoX-Forwarded-For
-Title fastcase (updated 20200818)
-URL https://proxyiub.uits.iu.edu/login?url=https://apps.fastcase.com/Research/Login/SignIn.aspx?v=2&IPKey=uiJjwtZVTYz2tCO0p4yCCq%2bQzig8pnRcXt8bDf9odHGHoQWJx14g2ouaKB2QTVg4wnU52m%2fEiKyshk1TsySsFAP47eE9hZkr6i%2btVL8tylc87v74IpH1CdPHoIZ8UByz&LogoutUrl=https://www.indiana.edu/
-HJ https://www.fastcase.com/login
-HJ https://apps.fastcase.com
-HJ apps.fastcase.com
-HJ www.fastcase.com
-HJ fastcase.com
-DJ fastcase.com
 
 # Feature Films for Education moved to common stanza: feature-films-education.txt
 
-Title Federated Search
-# Changed machines [per jpillan] 4 November 2009 cs
-URL http://libmuse.uits.iu.edu:8000/muse/servlet/MusePeer?action=logon&userID=fsblprod&userPwd=fsblprod
-URL http://libmuse.uits.iu.edu:8000/muse/servlet/MusePeer?action=logon&userID=fsbl&userPwd=fsbl
-#U http://libfs.iu.edu:8000/muse/servlet/MusePeer?action=logon&userID=fsblprod&userPwd=fsblprod
-#U http://libfs.iu.edu:8000/muse/servlet/MusePeer?action=logon&userID=fsbl&userPwd=fsbl
-URL www.onesearch.iu.edu:8000/muse/servlet/MusePeer?action=login&userID=fsbl&userPwd=fsbl
-URL onesearch.iu.edu:8000/muse/servlet/MusePeer?action=login&userID=fsbl&userPwd=fsbl
-URL www.onesearch.iu.edu/bl
-HostJavaScript libmuse.uits.iu.edu
-#HJ libfs.iu.edu
-HostJavaScript www.onesearch.iu.edu
-HostJavaScript onesearch.iu.edu
-Find var _mnmHost_ = "129.79.10.44:9797";
-Replace var _mnmHost_ = "bert.lib.indiana.edu:2048/login?url=http://129.79.10.44:9797";
-#Find var _mnmHost_ = "129.79.5.119:9797";
-#Replace var _mnmHost_ = "bert.lib.indiana.edu:2048/login?url=http://129.79.5.119:9797";
+# Last reviewed by ralight 2026-12-16
+# Requested by libser
+Title Fibonacci Quarterly
+URL https://www.fq.math.ca/list-of-issues.html
+HJ www.fq.math.ca
+HJ fq.math.ca
+DJ math.ca
 
 # Film Platform moved to common stanza: film-platform.txt
 
-# Added per CWL 10-16-2019
+# Last reviewed by ralight 2026-12-16
 Title Fire Insurance Maps Online
 URL https://fims.historicalinfo.com
 HJ fims.historicalinfo.com
 DJ fims.historicalinfo.com
 
-# OCLC FirstSearch moved to common_stanza
-
-# Updated per ralight 2021-08-03
+# Last reviewed by ralight 2026-12-16
 Title Fonti musicali Italiane
 URL https://www.sidm.it/ojs/index.php/fmi/issue/archive
 HJ http://www.sidm.it
 HJ www.sidm.it
 DJ sidm.it
 
-# Updated per ralight 2021-08-03
+# Last reviewed by ralight 2026-12-6
 Title For the Learning of Mathematics
 URL https://flm-journal.org/
 HJ http://flm-journal.org
 DJ flm-journal.org
 
-# added per CWL 7-20-20
+# Last reviewed by ralight 2026-12-16
 Title Fortunoff Video Archive
 URL https://fortunoff.aviaryplatform.com
 HJ https://fortunoff.aviaryplatform.com
@@ -1965,66 +1844,27 @@ DJ aviaryplatform.com
 
 # Forum : for Promoting 3-19 Comprehensive Education moved to common stanza: forum-lwbooks.txt
 
-Title Foundation Directory Online
-URL https://fconline.foundationcenter.org/ipl.php
-HJ fconline.foundationcenter.org
-DJ foundationcenter.org
-
-# Updated per ralight 2021-08-03
-Title Foundation Review
-URL https://scholarworks.gvsu.edu/tfr
-HJ http://scholarworks.gvsu.edu
-HJ scholarworks.gvsu.edu
-DJ gvsu.edu
-
-# Added per CWL 12-06-2019
+# Last reviewed by ralight 2026-12-16
 Title Frankfurter Allgemeine, F.A.Z.-Bibliotheksportal
 URL https://www.faz-biblionet.de/faz-portal
 HJ https://www.faz-biblionet.de/
 # (needed for recaptcha)
 # HJ https://www.google.com/
 
+# Serials ordering investigating access problem 2026-12-16
 Title French 17
 URL http://french17.unl.edu
 HJ french17.unl.edu
 DJ unl.edu
 
-# Fulcrum moved to common stanza
+# Fulcrum moved to common stanza: fulcrum.txt
 
-# Updated per ralight 2022-05-05
-# Stanza previously called Fundamenta Mathematicae
-T Institute of Mathematics of the Polish Academy of Sciences (updated 20220504)
-U http://www.impan.pl
-HJ https://impan.pl
-HJ https://journals.impan.pl
-HJ https://www.impan.pl
-HJ impan.pl
-HJ journals.impan.gov.pl
-HJ journals.impan.pl
-HJ www.impan.gov.pl
-HJ www.impan.pl
-DJ impan.gov.pl
-DJ impan.pl
 
-# Added per ralight 2025-02-03
-# Requested by libser
-Title Fibonacci Quarterly
-URL https://www.fq.math.ca/list-of-issues.html
-HJ www.fq.math.ca
-HJ fq.math.ca
-DJ math.ca
 
 ## **************************GGGGG*****************************************************************
 
-# Updated per ralight 2021-08-03
-Title G3 Genes Genomes Genetics
-URL https://www.g3journal.org/
-HJ http://www.g3journal.org
-HJ www.g3journal.org
-HJ g3journal.org
-DJ g3journal.org
 
-# Updated per ralight 2023-01-09
+# Last reviewed by ralight 2026-12-16
 # Stanza provided by support to resolve issue
 T Gallup Analytics
 HTTPHeader -response -block Content-Security-Policy
@@ -2034,7 +1874,7 @@ DJ gallup.com
 # Neverproxy added per directions from provider
 NeverProxy content.gallup.com
 
-# Updated per CWL 04-29-2022
+# Last reviewed by ralight 2026-12-16
 Title Gazeta Wyborcza
 U https://wyborcza.pl
 HJ https://wyborcza.pl
@@ -2049,8 +1889,7 @@ DJ classic.wyborcza.pl
 
 # GeoScienceWorld moved to common stanza: geoscienceworld.txt
 
-
-# Added per RAL 5 Mar 2018
+# Last reviewed by ralight 2026-12-16
 Title Glasnik matematicki
 URL https://web.math.pmf.unizg.hr/glasnik
 HJ http://web.math.pmf.unizg.hr
@@ -2079,7 +1918,7 @@ HJ webapp.glossaryofgeology.org
 DJ americangeosciences.org
 DJ glossaryofgeology.org
 
-# Google Scholar moved to common stanza
+# Google Scholar moved to common stanza: google-scholar.txt
 
 # Updated per ralight 2026-09-08
 Title Grand Secretariat Archives
@@ -2092,21 +1931,12 @@ HJ www.ihp.sinica.edu.tw
 HJ ihp.sinica.edu.tw
 DJ sinica.edu.tw
 
-# Updated per RAL 2020-02-18
+# Updated per ralight 2026-12-16
 Title GSA Today
-URL https://www.geosociety.org/GSA/Publications/GSA_Today/GSA/GSAToday/home.aspx
-HJ http://www.geosociety.org/gsatoday
+URL https://www.geosociety.org/publications/gsa-today
+HJ http://www.geosociety.org
 HJ www.geosociety.org
-HJ rock.geosociety.org
-HJ ftp://rock.geosociety.org
 DJ geosociety.org
-
-# moved to general.txt per ralight 2022-03-09
-Title Guidestar Pro
-URL https://www.guidestar.org
-HJ www.guidestar.org
-HJ guidestar.org
-DJ guidestar.org
 
 
 ## **************************HHHHH*****************************************************************
@@ -2399,6 +2229,21 @@ HJ https://icsd.fiz-karlsruhe.de/
 DJ fiz-karlsruhe.de
 
 # INSPIRE moved to common stanza
+
+# Last reviewed by ralight 2026-12-16
+# Stanza previously called Fundamenta Mathematicae
+T Institute of Mathematics of the Polish Academy of Sciences (updated 20220504)
+U http://www.impan.pl
+HJ https://impan.pl
+HJ https://journals.impan.pl
+HJ https://www.impan.pl
+HJ impan.pl
+HJ journals.impan.gov.pl
+HJ journals.impan.pl
+HJ www.impan.gov.pl
+HJ www.impan.pl
+DJ impan.gov.pl
+DJ impan.pl
 
 # Updated per ralight 2026-10-02
 AnonymousURL +https://static.iopscience.com/*.js
@@ -3015,6 +2860,13 @@ HJ http://knowledgequest.aasl.org
 HJ knowledgequest.aasl.org
 DJ aasl.org
 
+# Last reviewed by ralight 2026
+Title KoreaA2Z
+URL https://www.koreaa2z.com/
+HJ http://www.koreaa2z.com/
+HJ www.koreaa2z.com
+DJ koreaa2z.co
+
 # Added per CWL 2023-04-28
 Title Kyobo Scholar
 URL https://scholar.kyobobook.co.kr
@@ -3094,6 +2946,8 @@ DJ cabi.org
 NeverProxy https://cdnjs.cloudflare.com
 NeverProxy https://cdn.cabi.org
 NeverProxy https://api.cabi.org
+
+# LibLynx moved to common stanza: liblynx.txt
 
 Title Library Leadership & Management
 URL https://journals.tdl.org/llm/index.php/llm/index
@@ -3247,6 +3101,19 @@ HJ https://www.materialconnexion.online
 DJ materialconnexion.com
 DJ library.materialconnexion.com
 DJ materialconnexion.online
+
+# Last reviewed by ralight 2026-12-16
+# Stanza previously called Comptes rendus mathematiques de l'Academie des sciences
+# Tracked in Single Journals
+Title Mathematical Reports (Added 20230501)
+URL https://mr.math.ca/
+HJ http://mr.math.ca/
+HJ https://cr.math.ca
+HJ http://cr.math.ca
+HJ https://mathreports.ca
+HJ http://mathreports.ca
+DJ mathreports.ca
+DJ math.ca
 
 # Updated per ralight 2026-11-23
 Title Mathematical Sciences Publishers (updated 20261009)
@@ -3537,6 +3404,17 @@ HJ armusicanthology.com
 DJ armusicanthology.com
 DJ musiclibraryassoc.org
 
+# Last reviewed by ralight 2026-11-25
+# Previously called Academic Rights Press
+Title MusicID ARP
+URL http://www.academicrightspress.com/
+HJ https://www.academicrightspress.com/
+HJ https://academicrightspress.com
+HJ https://musicid.academicrightspress.com
+HJ academicrightspress.com
+HJ musicid.academicrightspress.com
+DJ academicrightspress.com
+
 # Updated per ralight 2025-01-22
 Title Media Education Foundation Films (updated 20250118)
 URL https://films.mediaed.org
@@ -3766,6 +3644,8 @@ Replace 'ip/nopage.cfm?turl=http://^Anutritioncaremanual.org' + window.location.
 Title Obsidian
 URL https://casit.illinoisstate.edu/obsidian/index.php/obsidian/issue/archive
 HJ casit.illinoisstate.edu
+
+# OCLC FirstSearch moved to common_stanza: oclc-firstsearch.txt
 
 # New per cwl 2019-05-03
 Title OnArchitecture
@@ -5246,6 +5126,17 @@ DJ thewirechina.com
 # Old City Publishing moved to common stanza: old-city-publishing.txt
 #  Wiley Digital Archives moved to common stanza
 
+# Updated per ralight 2026-12-16
+AnonymousURL +https://api.taylorfrancis.com/*
+AnonymousURL +https://events.taylorandfrancis.com/*
+Title World of Learning (updated 20220512)
+URL https://www.worldoflearning.com
+HJ https://www.worldoflearning.com
+HJ https://api.taylorfrancis.com
+HJ https://events.taylorandfrancis.com
+HJ www.worldoflearning.com
+DJ worldoflearning.com
+AnonymousURL -*
 
 # Updated per ralight 2023-05-10
 Neverproxy fonts.googleapis.com
