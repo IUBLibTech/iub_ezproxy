@@ -11,6 +11,13 @@ HJ https://dev.libraries.indiana.edu
 HJ https://d9-6c4orfa-wdb7uvioauztu.us.platform.sh
 Option NoMetaEZproxyRewriting
 
+# Last reviewed by ralight 2026-12-16
+# Moved to requireauthentication.txt because IPv6 not supported
+Title Classical Singer (updated 20220330)
+URL https://www.csmusic.net/
+HJ  www.csmusic.net
+DJ  csmusic.net
+
 # Moved to always authenticate because vendor does not support IPV6
 # Added per CWL 2022-3-31
 Title Gu dai li shi wen hua yan jiu ji kan hui shuo ku 
