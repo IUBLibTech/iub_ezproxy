@@ -1175,12 +1175,6 @@ DJ chaoxing.com
 NeverProxy ss.chaoxing.com
 NeverProxy rtt.5read.com
 
-# Serials ordering investigating access problem 2026-12-16
-Title Chemical Educator
-URL http://chemeducator.org/tocs.htm
-HJ chemeducator.org
-DJ chemeducator.org
-
 # Chicago Manual of Style Online (CMOS) moved to common stanza: chicago-manual-style.txt
 
 # Last reviewed by ralight 2026-12-16
@@ -1577,6 +1571,18 @@ HJ lib.music.org
 HJ music.org
 DJ music.org
 
+# Last reviewed by ralight 2026-12-17
+# Previously called: Understanding Hate in America
+Title Documenting White Supremacy and its Opponents in the 1920s
+URL https://dwso.revealdigital.org/
+HJ https://uhia.revealdigital.org
+HJ https://kkknews.revealdigital.com
+HJ kkknews.revealdigital.com
+HJ uhia.revealdigital.org
+HJ dwso.revealdigital.org
+HJ revealdigital.org
+DJ revealdigital.org
+
 # Updated per ralight 2026-12-16
 Title DRAM
 NeverProxy www.dramonline.org
@@ -1633,13 +1639,6 @@ HJ https://www.earticle.net/
 HJ earticle.net
 HJ http://www.earticle.net
 DJ earticle.net
-
-# Serials ordering investigating access problem 2026-12-16
-Title East Asian science, technology, and medicine
-URL http://www.eastm.org/index.php/journal/issue/archive
-HJ www.eastm.org
-HJ eastm.org
-DJ eastm.org
 
 # Last reviewed by ralight 2026-12-16
 # This is the stanza for the main IU Bloomington Ebook Central Account (iub-ebooks)
@@ -1777,12 +1776,6 @@ URL https://www.ejcancer.com/
 HJ www.ejcancer.com
 DJ ejcancer.com
 
-# Serials ordering investigating access problem 2026-12-16
-Title Evolutionary Ecology Research
-URL http://www.evolutionary-ecology.com
-HJ www.evolutionary-ecology.com
-DJ evolutionary-ecology.com
-
 # Last reviewed by ralight 2026-12-16
 ProxyHostnameEdit ^exacteditions.com$ exacteditions-com
 ProxyHostnameEdit .exacteditions.com$ -exacteditions-com
@@ -1850,12 +1843,6 @@ URL https://www.faz-biblionet.de/faz-portal
 HJ https://www.faz-biblionet.de/
 # (needed for recaptcha)
 # HJ https://www.google.com/
-
-# Serials ordering investigating access problem 2026-12-16
-Title French 17
-URL http://french17.unl.edu
-HJ french17.unl.edu
-DJ unl.edu
 
 # Fulcrum moved to common stanza: fulcrum.txt
 
@@ -1941,7 +1928,7 @@ DJ geosociety.org
 
 ## **************************HHHHH*****************************************************************
 
-# Updated per ralight 2024-08-24
+# Last reviewed by ralight 2026-12-17
 Title Harrassowitz Publishing (updated 20240814)
 URL http://www.harrassowitz-library.com
 Host https://harrassowitz-library.com/
@@ -1978,7 +1965,7 @@ HJ http://tl.harrassowitz-library.com/
 DJ harrassowitz-verlag.de
 
 
-# Updated per ralight 2024-07-25
+# Last reviewed by ralight 2026-12-17
 # Split Herald Times E-Edition to separate, requires authentication stanza
 Title Herald Times Online
 URL https://www.heraldtimesonline.com/
@@ -1992,27 +1979,7 @@ DJ olivesoftware.com
 Find var frameSrc = "//
 Replace var frameSrc = "https://
 
-
-
-# Updated per RAL 2020-11-06
-Title Hispanic American Periodicals Index (HAPI)
-URL https://hapi.ucla.edu
-HJ http://www.hapi.ucla.edu
-DJ ucla.edu
-
-# Updated per ralight 2021-05-18
-# Previously called: Understanding Hate in America
-Title Documenting White Supremacy and its Opponents in the 1920s
-URL https://dwso.revealdigital.org/
-HJ https://uhia.revealdigital.org
-HJ https://kkknews.revealdigital.com
-HJ kkknews.revealdigital.com
-HJ uhia.revealdigital.org
-HJ dwso.revealdigital.org
-HJ revealdigital.org
-DJ revealdigital.org
-
-# Updated ralight 2022-03-24
+# Last reviewed by ralight 2026-12-17
 Title Healio (updated 20220323)
 URL https://www.healio.com/
 HJ www.healio.com
@@ -2021,7 +1988,7 @@ HJ https://healio.com
 HJ https://journals.healio.com
 DJ healio.com
 
-# added per CWL 4-20-21
+# Last reviewed by ralight 2026-12-17
 Title Henle Library
 URL https://www.henle-library.com/en/institutions/
 HJ www.henle-library.com
@@ -2031,7 +1998,7 @@ DJ henle-library.com
 HJ https://backend.henle-library.com
 HJ backend.henle-library.com
 
-# Updated per ralight 2025-02-19
+# Cancelling with end of 2026, remove stanza in early 2027
 Title Henry Stewart Talks (updated 20250217)  
 URL https://hstalks.com/  
 HJ https://hstalks.com/  
@@ -2040,7 +2007,20 @@ HJ www.hstalks.com
 HJ hstalks.com  
 DJ hstalks.com
 
-# Updated per RAL 2021-01-21
+# Last reviewed by ralight 2026-12-17
+Title Hispanic American Periodicals Index (HAPI)
+URL https://hapi.ucla.edu
+HJ http://www.hapi.ucla.edu
+DJ ucla.edu
+
+# Last reviewed by ralight 2026-12-17
+Title History Culture Series
+URL http://www.hisculture.co.kr
+HJ www.hisculture.co.kr
+DJ hisculture.co.kr
+DJ co.kr
+
+# Last reviewed by ralight 2026-12-17
 Title The HistoryMakers African American Oral History Archive
 URL https://da.thehistorymakers.org
 HJ da.thehistorymakers.org
@@ -2052,44 +2032,20 @@ DJ thehistorymakers.org
 
 # Homeland Security Digital Library (HSDL) moved to common stanza: homeland-security-digital-library.txt
 
+# Last reviewed by ralight 2026-12-17
 Title Houston Journal of Mathematics
 URL http://www.math.uh.edu/~hjm/Electronic-Editions.html
 HJ https://www.math.uh.edu
 HJ www.math.uh.edu
 DJ math.uh.edu
 
-Title Human Geography
-URL http://www.hugeog.com/index.php/issues
-HJ https://hugeog.com/issues/
-HJ www.hugeog.com/issues/
-HJ https://www.hugeog.com/issues/
-DJ hugeog.com
-
-# Updated per RAL 2020
-Title Human Kinetics
-HTTPHeader -request -process X-Requested-With
-U https://www.humankinetics.com/
-HJ http://www.humankinetics.com
-HJ www.humankinetics.com
-HJ journals.humankinetics.com
-HJ https://journals.humankinetics.com
-HJ hk.humankinetics.com
-DJ humankinetics.com
-
-# added per CWL 03-05-24
-Title History Culture Series
-URL http://www.hisculture.co.kr
-HJ www.hisculture.co.kr
-DJ hisculture.co.kr
-DJ co.kr
 
 ## **************************IIIII*****************************************************************
 
 # IBISWorld moved to common stanza: ibisworld.txt
+# IEEE Xplore moved to common stanza: ieee-xplore.txt
 
-## IEEE Xplore moved to common stanza
-
-# Updated per RAL 2020-10-29
+# Last reviewed by ralight 2026-12-17
 Title IGI Global
 URL https://www.igi-global.com/gateway
 HJ www.igi-global.com
@@ -2112,39 +2068,7 @@ NeverProxy www.dds.indiana.edu
 NeverProxy https://iu.illiad.oclc.org
 NeverProxy iu.illiad.oclc.org
 
-# Updated per ralight 2024-01-29
-# HTTPheader line localized by recommendation from OCLC to resolve issue with other resources. Does not match OCLC DB site stanza.
-Option DomainCookieOnly
-Title IMF eLibrary Statistics (updated 20220627)
-HTTPHeader -request -process X-ST
-HTTPHeader -request -process X-Requested-With
-MimeFilter application/json .* javascript
-URL http://elibrary-data.imf.org/
-HJ data.imf.org
-HJ datahelp.imf.org
-HJ elibrary-data.imf.org
-HJ elibrary.imf.org
-HJ https://data.imf.org
-HJ https://elibrary.imf.org
-HJ https://imf.org
-HJ https://www.bookstore.imf.org
-HJ https://www.elibrary-areaer.imf.org
-HJ https://www.elibrary.imf.org
-HJ https://www.imf.org
-HJ https://www.imfbookstore.org
-HJ imf.org
-HJ www.bookstore.imf.org
-HJ www.elibrary-areaer.imf.org
-HJ www.elibrary.imf.org
-HJ www.imf.org
-HJ www.imfbookstore.org
-HJ www.imfstatistics.org
-DJ imf.org
-DJ imfstatistics.org
-NeverProxy by.uservoice.com
-NeverProxy widget.uservoice.com
-Option Cookie
-
+# Last reviewed by ralight 2026-12-17
 Title Inderscience Online
 URL http://www.inderscienceonline.com
 HJ https://www.inderscienceonline.com
@@ -2159,21 +2083,13 @@ DJ inderscienceonline.com
 HJ inderscienceonline.scienceconnect.io
 DJ inderscienceonline.scienceconnect.io
 
-Title Index of Medieval Art
-URL https://theindex.princeton.edu
-HJ http://ima.princeton.edu
-HJ ima.princeton.edu
-HJ ica1.princeton.edu
-HJ ica.princeton.edu
-HJ theindex.princeton.edu
-DJ princeton.edu
-
-# Updated per CWL 2024-06-24
+# Last reviewed by ralight 2026-12-17
 Title Indiana University Mathematics Journal
 URL https://www.iumj.indiana.edu/IUMJ/issues.php
 HJ http://www.iumj.indiana.edu/IUMJ/issues.php
 HJ www.iumj.indiana.edu
 
+# Last reviewed by ralight 2026-12-17
 Title IndiaStat
 URL https://www.indiastat.com
 HJ http://www.indiastat.com
@@ -2182,19 +2098,18 @@ DJ indiastat.com
 Find window.location.href=deltaNode.content
 Replace window.location.href=deltaNode.content.replace(/www.indiastat.com/, '^pwww.indiastat.com^')
 
-# Updated per RAL 2021-01-28
-Title World Tourism Organization (WTO)
-URL http://www.unwto.org/
-HJ https://www.e-unwto.org
-HJ https://e-unwto.org
-HJ http://www.e-unwto.org
-HJ www.unwto.org
-HJ www.e-unwto.org
-DJ unwto.org
-DJ e-unwto.org
-# Scienceconnect.io HJ & DJ lines added to resolve dropped proxy issue per ralight 2024-08-01
-HJ e-unwto.scienceconnect.io
-DJ e-unwto.scienceconnect.io
+# Last reviewed by ralight 2026-12-17
+Title Indo-European Studies (updated 20220404)
+URL http://www.jiesonline.com
+HJ https://www.jiesonline.com
+HJ https://jiesonline.com
+HJ jiesonline.com
+HJ https://www.jies.org/
+HJ www.jies.org/
+HJ https://jies.org/
+HJ jies.org/
+DJ jiesonline.com
+DJ jies.org
 
 # INFORMS PubsOnline moved to common stanza: informs-pubsonline.txt
 # Ingenta moved to common stanza
@@ -2228,7 +2143,7 @@ URL https://icsd.fiz-karlsruhe.de/
 HJ https://icsd.fiz-karlsruhe.de/
 DJ fiz-karlsruhe.de
 
-# INSPIRE moved to common stanza
+# INSPIRE moved to common stanza: inspire.txt
 
 # Last reviewed by ralight 2026-12-16
 # Stanza previously called Fundamenta Mathematicae
@@ -2294,6 +2209,7 @@ DJ iopscience.com
 DJ iopscience.org
 AnonymousURL -*
 
+# Last reviewed by ralight 2026-12-17
 Title Integrum Profi
 URL http://aclient.integrum.ru/gate/?name=Indiana_University
 HJ http://aclient.integrum.ru
@@ -2304,7 +2220,7 @@ HJ https://aafnet.integrum.ru
 DJ aafnet.integrum.ru
 DJ integrum.ru
 
-# Updated per ralight 2025-04-16
+# Last reviewed by ralight 2026-12-17
 Title InteLex Past Masters (updated 20250401)
 URL https://pm.nlx.com/
 HJ crkn.nlx.com
@@ -2320,7 +2236,7 @@ HJ trial.nlx.com
 HJ www.nlx.com
 DJ nlx.com
 
-# Updated per ralight 2023-03-02
+# Last reviewed by ralight 2026-12-17
 NeverProxy instance.metastore.ingenta.com
 NeverProxy pub2web.metastore.ingenta.com
 T Intellect Discover  (Added 20230227)
@@ -2329,7 +2245,7 @@ HJ https://www.intellectdiscover.com
 HJ http://intellectdiscover.com
 DJ intellectdiscover.com
 
-# Updated per RAL 2020-02-18
+# Last reviewed by ralight 2026-12-17
 Title Inter-Research Science Publisher
 URL https://www.int-res.com/
 HJ https://www.int-res.com
@@ -2338,20 +2254,15 @@ HJ www.int-res.com
 HJ int-res.com
 DJ int-res.com
 
+# Last reviewed by ralight 2026-12-17
 Title Interaction of Color 
-# updated per CWL 1-10-25
 URL https://www.interactionofcolor.com
 HJ https://www.interactionofcolor.com
 HJ https://interactionofcolor.com
 HJ www.interactionofcolor.com
 DJ interactionofcolor.com 
 
-Title Interface
-URL http://ascla.ala.org/interface
-HJ https://ascla.ala.org
-HJ ascla.ala.org
-DJ ala.org
-
+# Last reviewed by ralight 2026-12-17
 Title International abstracts in operations research
 URL https://iaorifors.com/
 HJ iaorifors.com
@@ -2360,14 +2271,14 @@ HJ www.palgrave-journals.com
 HJ palgrave-journals.com
 DJ palgrave-journals.com
 
-# Updated to https per RAL 2018-07-06
+# Last reviewed by ralight 2026-12-17
 Title International Journal of Wilderness
 URL https://ijw.org/current-volume/
 HJ http://ijw.org
 HJ ijw.org
 DJ ijw.org
 
-# Updated per RAL 2020-10-29
+# Last reviewed by ralight 2026-12-17
 Title International Press
 URL http://intlpress.com/
 H intlpress.com
@@ -2382,12 +2293,13 @@ DJ projecteuclid.org
 DJ emis.de
 DJ mrlonline.org
 
+# Last reviewed by ralight 2026-12-17
 Title Iran namag
 URL https://www.irannamag.com/en/past-issues
 HJ www.irannamag.com
 DJ irannamag.com 
 
-# Updated per ralight 2025-07-09
+# Last reviewed by ralight 2026-12-17
 Title Iter: Gateway to the Middles Ages and Renaissance (updated 20250707)
 URL https://www.itergateway.org
 HJ beww.itergateway.org
@@ -2418,7 +2330,7 @@ DJ iterpubs.org
 
 ## **************************JJJJJ*****************************************************************
 
-# Updated per RAL 2020-12-10
+# Last reviewed by ralight 2026-12-17
 Title JAP-Online
 URL https://bookauctionrecords.org/
 HJ http://bookauctionrecords.org
@@ -2461,14 +2373,6 @@ URL https://jinbutsu-plus.com/
 HJ https://jinbutsu-plus.com
 DJ jinbutsu-plus.com
 
-# Updated per ralight 2023-05-17
-ProxyHostnameEdit www.mgebooks.cn$ www-mgebooks-cn
-T Modern Chinese Books Database (Added 20230515)
-U https://www.mgebooks.cn
-HJ https://www.mgebooks.cn
-HJ www.mgebooks.cn
-DJ mgebooks.cn
-
 # Updated per ralight 2026-02-06
 Title JHU Guide to Literary Theory and Criticism (updated 20260211)
 URL https://litguide.press.jhu.edu
@@ -2478,11 +2382,13 @@ HJ www.litguide.press.jhu.edu
 HJ www.press.jhu.edu
 DJ press.jhu.edu
 
+# Updated per ralight 2026-12-17
+# Tracked in Single Journals database but actually an OA title
 Title Jinko suikei geppo
-URL http://www.stat.go.jp/data/jinsui/index.htm
-Host www.stat.go.jp
+NeverProxy http://www.stat.go.jp
+NeverProxy https://www.stat.go.jp
 
-# Added per RAL 2020-04-29
+# Last reviewed by ralight 2026-12-17
 # Elsevier title with access on native platform
 Title JMCC
 URL https://www.jmmc-online.com/
@@ -2490,7 +2396,7 @@ HJ www.jmmc-online.com
 HJ jmmc-online.com
 DJ jmmc-online.com
 
-# Updated per RAL 2019-10-04
+# Last reviewed by ralight 2026-12-17
 Title John Benjamins e-Platform
 URL https://www.jbe-platform.com/
 HJ http://www.jbe-platform.com/
@@ -2498,7 +2404,7 @@ HJ jbe-platform.com
 HJ https://jbe-platform.com
 DJ jbe-platform.com
 
-# Added per RAL 2020-04-28
+# Last reviewed by ralight 2026-12-17
 # Elsevier title with access on native platform
 Title Journal of Adolescent Health
 URL https://www.jahonline.org/
@@ -2513,13 +2419,13 @@ URL https://www.foodsystemsjournal.org/index.php/fsj
 HJ www.foodsystemsjournal.org
 DJ foodsystemsjournal.org
 
-# Added per rms 2021-04-16
+# Last reviewed by ralight 2026-12-17
 Title Journal of Ancient Egyptian Interconnections
 URL https://egyptianexpedition.org/volumes/
 HJ egyptianexpedition.org
 DJ egyptianexpedition.org
 
-# Added per RAL 2020-07-08
+# Last reviewed by ralight 2026-12-17
 # Elsevier title with access on native platform
 Title Journal of Clinical Epidemiology
 URL https://www.jclinepi.com/
@@ -2527,13 +2433,7 @@ HJ www.jclinepi.com
 HJ jclinepi.com
 DJ jclinepi.com
 
-# Updated to add https per RAL 2018-06-27
-Title Journal of Comparative Family Studies
-URL https://soci.ucalgary.ca/jcfs/issues/archive
-HJ http://soci.ucalgary.ca
-HJ soci.ucalgary.ca
-
-# Added per RAL 2020-07-20
+# Last reviewed by ralight 2026-12-17
 # Elsevier title with access on native platform
 Title Journal of Hepatology
 URL https://www.journal-of-hepatology.eu/
@@ -2541,32 +2441,22 @@ HJ www.journal-of-hepatology.eu
 HJ journal-of-hepatology.eu
 DJ journal-of-hepatology.eu
 
-# Updated per ralight 2022-04-07
-Title Indo-European Studies (updated 20220404)
-URL http://www.jiesonline.com
-HJ https://www.jiesonline.com
-HJ https://jiesonline.com
-HJ jiesonline.com
-HJ https://www.jies.org/
-HJ www.jies.org/
-HJ https://jies.org/
-HJ jies.org/
-DJ jiesonline.com
-DJ jies.org
 
-# Updated per RAL 2020-10-22
+# Last reviewed by ralight 2026-12-17
 Title Journal of International Business Education
 URL https://www.neilsonjournals.com/omereji/omerev1.html
 HJ www.neilsonjournals.com
 HJ http://www.neilsonjournals.com
 DJ neilsonjournals.com
 
+# Updated per ralight 2026-12-17
 Title Journal of Investment Management
 URL https://www.joim.com/uib
+HJ https://joim.com
 HJ www.joim.com
 DJ joim.com
 
-# Updated per ralight 2024-12-04
+# Last reviewed by ralight 2026-12-17
 Title Journal of Orthopaedic and Sports Physical Therapy (updated 20241127)
 URL https://www.jospt.org
 HJ https://jospt.org
@@ -2576,29 +2466,21 @@ HJ jospt.org
 HJ www.jospt.org
 DJ jospt.org
 
-# Added per ralight 2023-04-04
+# Last reviewed by ralight 2026-12-17
 # Elsevier title with access on native platform
 Title Journal of Pediatrics
 URL https://www.jpeds.com
 HJ www.jpeds.com
 DJ jpeds.com
 
-# Updated per ralight 2021-12-23
-Title Journal of Soil and Water Conservation
-URL http://www.jswconline.org
-HJ https://www.jswconline.org
-HJ www.jswconline.org
-HJ www.swcs.org
-DJ jswconline.org
-DJ swcs.org
-
+# Updated per ralight 2026-12-17
 Title Journal of Strategic Management Education
-URL http://www.senatehall.com/strategic-management
+URL https://www.senatehall.com/strategic-management
+HJ http://www.senatehall.com/strategic-management
 HJ www.senatehall.com
 DJ senatehall.com
 
-
-# Added per RAL 2020-06-22
+# Last reviewed by ralight 2026-12-17
 # Elsevier title with access on native platform
 Title Journal of Substance Abuse Treatment
 URL https://www.journalofsubstanceabusetreatment.com
@@ -2606,21 +2488,21 @@ HJ www.journalofsubstanceabusetreatment.com
 DJ journalofsubstanceabusetreatment.com
 HJ journalofsubstanceabusetreatment.com
 
-# Added per ralight 2023-12-05
+# Last reviewed by ralight 2026-12-17
 # Elsevier title with access on native platform
 Title Journal of the Academy of Nutrition and Dietetics
 URL https://www.jandonline.org/
 HJ www.jandonline.org
 DJ jandonline.org
 
-# Added per RAL 2020-06-29
+# Last reviewed by ralight 2026-12-17
 # Elsevier title with access on native platform
 Title Journal of the Neurological Sciences
 URL https://www.jns-journal.com/
 HJ www.jns-journal.com
 DJ jns-journal.com
 
-# Updated per ralight 2023-06-01
+# Last reviewed by ralight 2026-12-17
 Title Journal of the Oxford Centre for Buddhist Studies
 URL http://www.ocbs.org/ojs
 HJ http://jocbs.org
@@ -2629,40 +2511,20 @@ HJ www.ocbs.org
 DJ ocbs.org
 DJ jocbs.org
 
-# Updated per ralight 2021-12-23
+# Last reviewed by ralight 2026-12-17
 Title Journal of the Polynesian Society
 URL http://thepolynesiansociety.org/jps/index.php/JPS/issue/archive
 HJ https://thepolynesiansociety.org
 DJ thepolynesiansociety.org
 
-# updated to https per RAL 2020-06-19
+# Last reviewed by ralight 2026-12-17
 Title Journal of the Royal Astronomical Society of Canada
 URL https://rasc.ca/jrasc/recent-subscriber
 HJ http://rasc.ca/journal
 HJ rasc.ca
 DJ rasc.ca
 
-Title The Journal of Weather Modification
-URL https://journalofweathermodification.org/index.php/JWM/issue/archive
-HJ www.journalofweathermodification.org
-HJ journalofweathermodification.org
-DJ journalofweathermodification.org
-
-#Title Judaic Scholar Digital Reference Library
-#URL https://publishersrow.com/indiana
-#HJ http://www.publishersrow.com
-#HJ www.publishersrow.com
-#HJ http://publishersrow.com
-#HJ publishersrow.com
-#DJ publishersrow.com
-
-# Updated per RAL 2020-03-25
-Title Judaica Librarianship
-URL https://ajlpublishing.org/index.php/jl
-HJ http://ajlpublishing.org/jl
-DJ ajlpublishing.org
-
-# Updated per ralight 2024-11-13
+# Last reviewed by ralight 2026-12-17
 AnonymousURL +https://cdn.jusmundi.com/*
 Title Jus Mundi - Academic Research (updated 20241110)
 HTTPHeader -request -process Access-Control-Allow-Origin
@@ -2672,22 +2534,6 @@ HJ http://cdn.jusmundi.com
 HJ https://cdn.jusmundi.com
 DJ jusmundi.com
 AnonymousURL -*
-
-# Updated per ralight 2023-03-27
-# Resource previously called JustisOne
-Title vLex (updated 202001204)
-URL https://vlex.com/account/login_ip
-HJ us.vlex.com
-HJ latam.vlex.com
-HJ app.vlex.com
-HJ https://app.vlex.com
-HJ vlex.com
-HJ https://justis.vlex.com
-HJ justis.vlex.com
-# Legacy platform host included during platform migraation
-HJ https://app.justis.com
-DJ vlex.com
-NeverProxy identity.vlex.com
 
 
 ## **************************KKKKK*****************************************************************
@@ -3348,6 +3194,14 @@ Replace src="https://^Simage.moazine.com^/
 Find script src='https://  
 Replace script src='https://^A
 AnonymousURL -*
+
+# Last reviewed by ralight 2026-12-17
+ProxyHostnameEdit www.mgebooks.cn$ www-mgebooks-cn
+T Modern Chinese Books Database (Added 20230515)
+U https://www.mgebooks.cn
+HJ https://www.mgebooks.cn
+HJ www.mgebooks.cn
+DJ mgebooks.cn
 
 # Modern Language Association moved to common stanza per ralight 2025-08-13
 
@@ -5041,6 +4895,22 @@ DJ musicanet.org
 
 # Vitallaw Premium moved to common stanza
 
+# Last reviewed by ralight 2026-12-17
+# Resource previously called JustisOne
+Title vLex (updated 202001204)
+URL https://vlex.com/account/login_ip
+HJ us.vlex.com
+HJ latam.vlex.com
+HJ app.vlex.com
+HJ https://app.vlex.com
+HJ vlex.com
+HJ https://justis.vlex.com
+HJ justis.vlex.com
+# Legacy platform host included during platform migraation
+HJ https://app.justis.com
+DJ vlex.com
+NeverProxy identity.vlex.com
+
 # Updated per ralight 2021-07-20
 Title Voxgov
 URL https://www.voxgov.com
@@ -5189,6 +5059,20 @@ Find returnLocation = scheme + location.hostname + (location.port != "" ? ":" + 
 Replace returnLocation = "https://^Aiublibraries.on.worldcat.org"
 Find sendLocation = scheme + location.hostname + (location.port != "" ? ":" + location.port : "")
 Replace sendLocation = "https://^siublibraries.on.worldcat.org^"
+
+# Last reviewed by ralight 2026-12-17
+Title World Tourism Organization (WTO)
+URL http://www.unwto.org/
+HJ https://www.e-unwto.org
+HJ https://e-unwto.org
+HJ http://www.e-unwto.org
+HJ www.unwto.org
+HJ www.e-unwto.org
+DJ unwto.org
+DJ e-unwto.org
+# Scienceconnect.io HJ & DJ lines added to resolve dropped proxy issue per ralight 2024-08-01
+HJ e-unwto.scienceconnect.io
+DJ e-unwto.scienceconnect.io
 
 
 # Updated per ralight 2024-02-14
