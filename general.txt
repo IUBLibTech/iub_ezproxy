@@ -1010,8 +1010,7 @@ Option NoMetaEZproxyRewriting
 
 ## **************************CCCCC*****************************************************************
 
-# Serials ordering investigating access problem 2026-12-16
-# Updated per ralight 2023-02-22
+# Last reviewed by ralight 2026-12-18
 # Central Asia and the Caucasus journal tracked in Single Journals database
 Title CA & CC Press
 URL https://www.ca-c.org
